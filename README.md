@@ -1,5 +1,6 @@
+###
 🍱 Lunch Tray App
-
+-------------------
 A simple and user-friendly Android food ordering application that allows users to select meals, customize their tray, and view a final order summary with pricing.
 
 🚀 Features
